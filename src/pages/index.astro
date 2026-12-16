@@ -12,7 +12,6 @@ import ComparisonTable from '../components/ComparisonTable.astro';
 import Pricing from '../components/Pricing.astro';
 import VisitorMap from '../components/VisitorMap.astro';
 import ProductsPanel from '../components/ProductsPanel.astro';
-import ImagePlaceholder from '../components/ImagePlaceholder.astro';
 import Footer from '../components/Footer.astro';
 import Icon from '../components/Icon.astro';
 import { tiers, startUrl } from '../data/pricing';
@@ -184,9 +183,18 @@ const testimonials = [
     lead="Every product gets its own help center on its own domain, themed in the studio until no one could tell they share a platform."
   >
     <div class="grid g3">
-      <ImagePlaceholder label="Help center: clean and light" hint="Minimal SaaS docs look: white, generous spacing, blue accent." width={900} height={640} />
-      <ImagePlaceholder label="Help center: bold and colorful" hint="Strong brand color header, playful type. Clearly a different company." width={900} height={640} />
-      <ImagePlaceholder label="Help center: dark or editorial" hint="A third direction, dark mode or serif editorial, to show the range." width={900} height={640} />
+      <figure class="shot">
+        <img src="/images/help-beecastle-article.webp" alt="A BeeCastle help center article: clean light layout with an on-this-page outline" width="1080" height="768" loading="lazy" />
+        <figcaption>help.beecastle.com · article</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/images/help-beecastle-home.webp" alt="The BeeCastle help center home: bright yellow to cyan gradient hero with search and popular articles" width="1040" height="740" loading="lazy" />
+        <figcaption>help.beecastle.com · home</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/images/help-owr-home.webp" alt="The Old World Rankings help center: dark theme with a knowledge base sidebar and gold accents" width="900" height="640" loading="lazy" />
+        <figcaption>help.oldworldrankings.com · home</figcaption>
+      </figure>
     </div>
     <p class="mono" style="color:var(--muted-foreground);font-size:var(--fs-xs);margin-top:16px;text-align:center"><a href="/features/help-center" style="color:var(--primary)">More on help centers</a></p>
   </Section>
